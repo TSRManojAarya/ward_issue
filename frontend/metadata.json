@@ -1,0 +1,5 @@
+{
+  "name": "Ward Issue Reporting System",
+  "description": "A role-based civic issue reporting platform for Citizens, Admins, and Staff.",
+  "requestFramePermissions": []
+}

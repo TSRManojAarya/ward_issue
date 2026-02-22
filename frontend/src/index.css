@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Merriweather", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  
+  --color-gov-blue: #0f2c59;
+  --color-gov-gold: #d4af37;
+  --color-gov-light: #f8f9fa;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-gov-light);
+  color: #1a202c;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+/* Make inputs and buttons slightly more squared for official look */
+input, select, textarea, button, .rounded-xl, .rounded-lg {
+  border-radius: 0.25rem !important; /* rounded */
+}
+
+/* Official Header Stripe */
+.gov-header-stripe {
+  background: linear-gradient(90deg, var(--color-gov-blue) 0%, #1e3a8a 100%);
+  border-bottom: 4px solid var(--color-gov-gold);
+}
